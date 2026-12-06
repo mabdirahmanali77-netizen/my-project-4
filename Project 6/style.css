@@ -1,0 +1,117 @@
+body{
+    display: flex;
+}
+
+.form_container{
+    max-width: 600px;
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 20px;
+    column-gap: 40px;
+}
+.form_group{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form_group label{
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: capitalize;
+    letter-spacing: 1px;
+}
+
+.form_group input{
+    padding: 5px;
+    border: 1px solid #E5E7EB;
+    border-radius: 5px;
+    width: 80%;
+    box-sizing: border-box;
+}
+
+input[type="password"]:user-valid{
+    border: 1px solid red;
+}
+input:focus{
+    border: 2px solid blue;
+}
+
+form h2{
+    margin: 0 0 20px;
+}
+
+form{
+    padding: 20px;
+}
+
+.btn button{
+    background-color: darkgreen;
+    padding: 12px 35px;
+    color: white;
+    border: 0;
+    border-radius: 10px;
+}
+
+button:hover{
+     background-color:#485A39;
+}
+
+.btn a{
+    text-decoration: none;
+    color: #596D48;
+    text-transform: capitalize;
+}
+
+.btn p{
+    font-size: 14px;
+}
+
+.sidebar{
+    width:50vh ;
+    height:100vh;
+    background-image: url(./halie-west-25xggax4bSA-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.logo-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 21vw;
+    height: 100px;
+    position: absolute;
+    top: 120px;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.logo-container>img{
+    width: 100px;
+    height: 100px;
+}
+
+.logo-container p{
+    color: white;
+    position: absolute;
+    top: 390px;
+}
+
+.logo-container a{
+    color: white;
+    text-decoration:none ;
+}
+
+
+
+
+
+
+
+
+
+
+
+
